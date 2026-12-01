@@ -1,25 +1,31 @@
-   # Diario IA Año 1
-   Mi diario de estudio de IA, Año 1.
-   # Diario IA Año 1
+# mini_ds
 
-Mi diario de estudio de IA. Estudio 4 horas al día: 2 de teoría y 2 de práctica.
+Mini librería de estructuras de datos y algoritmos hecha desde cero en Python, con pruebas de pytest.
 
-## Semana 1 (19 al 23 de octubre de 2026)
+## Estructuras
 
-### Teoría
-- CS50x, Clase 3 (Algoritmos): búsqueda lineal y binaria, selection sort, bubble sort, merge sort, recursión.
-- Big O: O(1), O(log n), O(n) y O(n²), y qué se ignora al escribirlo.
-- MIT 6.006, Clase 1, y Khan Academy (notación asintótica).
+| Módulo | Operación | Complejidad |
+|---|---|---|
+| pila.py | push, pop, peek | O(1) |
+| cola.py | enqueue | O(1) |
+| cola.py | dequeue (con pop(0)) | O(n) |
+| lista_enlazada.py | insertar_inicio | O(1) |
+| lista_enlazada.py | buscar | O(n) |
+| tabla_hash.py | insertar y buscar (promedio) | O(1) |
+| tabla_hash.py | buscar (peor caso, todo choca) | O(n) |
+| arbol.py | insertar y buscar (equilibrado) | O(log n) |
+| arbol.py | buscar (peor caso, queda como lista) | O(n) |
+| heap.py | minimo | O(1) |
+| heap.py | insertar y extraer_min | O(log n) |
 
-### Práctica
-- CS50P lección 0 (funciones y variables) y lección 1 (condicionales).
-- Programas en la carpeta cs50p: indoor.py, faces.py, deep.py, playback.py, einstein.py
-- Exercism (Python): Hello World.
+## Algoritmos
 
-### Lo que me costó
-- Recursión y caso base.
-- Comparar qué función crece más rápido en Big O.
+| Módulo | Algoritmo | Complejidad |
+|---|---|---|
+| ordenamientos.py | selection sort y bubble sort | O(n²) |
+| ordenamientos.py | merge sort | O(n log n) |
+| recursion.py | busqueda_binaria | O(log n) |
+| grafo.py | bfs y dfs | O(n + a), cada nodo y cada arista |
 
-### Lo que sigue
-- Lección 2 de CS50P (bucles) y ver la recursión paso a paso con Python Tutor.
-- Semana 2: listas enlazadas, pilas, colas y recursión.
+## Cómo correr las pruebas
+Con el entorno activo: `pytest`
