@@ -11,3 +11,6 @@ def sumar_fracciones(a, b, c, d):
     num = a * d + c * b
     den = b * d
     return simplificar(num, den)
+
+def descuento(precio, pct):
+    return precio - precio * pct / 100
