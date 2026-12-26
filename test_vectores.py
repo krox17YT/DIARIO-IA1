@@ -14,3 +14,6 @@ def test_longitud():
 def test_matriz_por_vector():
     assert matriz_por_vector([[1, 2], [3, 4]], [5, 6]) == [17, 39]
     assert matriz_por_vector([[0, 1], [1, 0]], [2, 8]) == [8, 2]
+def test_rotacion():
+    assert matriz_por_vector([[0, -1], [1, 0]], [3, 1]) == [-1, 3]
+    assert producto_punto([3, 1], [-1, 3]) == 0
