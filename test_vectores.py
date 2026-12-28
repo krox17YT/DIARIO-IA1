@@ -1,4 +1,4 @@
-from vectores import longitud, matriz_por_vector, producto_punto, sumar, escalar
+from vectores import longitud, matriz_por_matriz, matriz_por_vector, producto_punto, sumar, escalar
 
 def test_sumar():
     assert sumar([2, 5], [4, 1]) == [6, 6]
@@ -17,3 +17,6 @@ def test_matriz_por_vector():
 def test_rotacion():
     assert matriz_por_vector([[0, -1], [1, 0]], [3, 1]) == [-1, 3]
     assert producto_punto([3, 1], [-1, 3]) == 0
+def test_matriz_por_matriz():
+    assert matriz_por_matriz([[1, 2], [3, 4]], [[5, 6], [7, 8]]) == [[19, 22], [43, 50]]
+    assert matriz_por_matriz([[0, -1], [1, 0]], [[0, -1], [1, 0]]) == [[-1, 0], [0, -1]]

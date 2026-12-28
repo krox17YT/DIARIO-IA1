@@ -13,3 +13,16 @@ def matriz_por_vector(m, v):
     for fila in m:
         resultado.append(producto_punto(fila, v))
     return resultado    
+
+
+def matriz_por_matriz(a, b):
+    resultado = []
+    for i in range(len(a)):
+        fila = []
+        for j in range(len(b[0])):
+            suma = 0
+            for k in range(len(b)):
+                suma = suma + a[i][k] * b[k][j]
+            fila.append(suma)
+        resultado.append(fila)
+    return resultado    
